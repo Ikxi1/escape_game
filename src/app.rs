@@ -10,6 +10,7 @@ pub struct TemplateApp {
     position: (u32, u32),
 }
 
+
 impl Default for TemplateApp {
     fn default() -> Self {
         Self {
@@ -20,6 +21,7 @@ impl Default for TemplateApp {
         }
     }
 }
+
 
 impl TemplateApp {
     /// Called once before the first frame.
@@ -36,6 +38,7 @@ impl TemplateApp {
         }
     }
 }
+
 
 impl eframe::App for TemplateApp {
     /// Called by the framework to save state before shutdown.
@@ -69,7 +72,7 @@ impl eframe::App for TemplateApp {
 
         egui::CentralPanel::default().show(ui, |ui| {
             // The central panel the region left after adding TopPanel's and SidePanel's
-            ui.heading("eframe template");
+            ui.heading("escape game");
 
             ui.horizontal(|ui| {
                 ui.label("Write something: ");
@@ -85,4 +88,3 @@ impl eframe::App for TemplateApp {
         });
     }
 }
-
